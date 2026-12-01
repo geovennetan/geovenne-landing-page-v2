@@ -530,6 +530,47 @@ figure { margin: 0; }
 }
 .award .ico { color: var(--gold-400); }
 
+/* ⑥b 影片 */
+.videos {
+  background:
+    radial-gradient(50% 45% at 100% 0%, rgba(242, 182, 50, 0.28), transparent 70%),
+    linear-gradient(160deg, var(--blue-900), var(--blue-700));
+  color: #fff;
+}
+.videos .section-head h2 { color: #fff; }
+.video-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(74%, 300px);
+  gap: 16px;
+  margin: 0;
+  padding: 4px 4px 14px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+.video-item { scroll-snap-align: center; }
+.video-item video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 368 / 642;
+  background: var(--blue-900);
+  border: 3px solid var(--gold-400);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-strong);
+}
+@media (min-width: 768px) {
+  .video-row {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 300px));
+    justify-content: center;
+    gap: 24px;
+    overflow: visible;
+  }
+}
+
 /* ⑦ FAQ */
 .faq { background: #fff; }
 .with-icon { display: flex; align-items: center; gap: 10px; }
