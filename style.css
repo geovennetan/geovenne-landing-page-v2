@@ -1227,3 +1227,27 @@ p {
 .experience-note {
   display: none !important;
 }
+
+/* --- 2026-12-01：首页新增链接（信托基金与 PRS 规划、隐私政策） --- */
+.service-more {
+  margin: 2rem 0 0;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.service-more a {
+  color: var(--burgundy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.risk-notice .footer-links {
+  margin-top: 0.9rem;
+}
+
+.risk-notice .footer-links a {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
