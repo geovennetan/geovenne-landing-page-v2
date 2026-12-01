@@ -212,7 +212,8 @@ figure { margin: 0; }
   text-shadow: 0 2px 12px rgba(10, 42, 102, 0.35);
 }
 .hero h1 .hl { color: var(--gold-400); }
-.hero-lead { font-size: 1.3125rem; line-height: 1.7; color: rgba(255, 255, 255, 0.95); }
+.nowrap { white-space: nowrap; }
+.hero-lead { font-size: 1.3125rem; line-height: 1.7; text-align: justify; text-wrap: pretty; color: rgba(255, 255, 255, 0.95); }
 
 .cta-row {
   display: flex;
@@ -325,7 +326,7 @@ figure { margin: 0; }
 .prs-body { position: relative; z-index: 1; }
 .prs-card h2 { font-size: clamp(1.6rem, 6.4vw, 2.25rem); }
 .prs-card p { color: #2a2410; font-size: 1.25rem; line-height: 1.7; }
-.prs-card .fine-print { color: #5c4a14; font-size: 1.0625rem; }
+.prs-card .fine-print { color: #5c4a14; font-size: 1.25rem; line-height: 1.7; }
 .prs-card .btn { width: 100%; margin-top: 0.25rem; }
 
 /* ---------- 通用区块 ---------- */
@@ -841,7 +842,7 @@ body:not(.page-policy) .footer { padding-bottom: calc(28px + 84px + env(safe-are
   body { font-size: 1.125rem; }
   .hero-lead { font-size: 1.4375rem; }
   .prs-card p { font-size: 1.375rem; }
-  .prs-card .fine-print { font-size: 1.1875rem; }
+  .prs-card .fine-print { font-size: 1.375rem; }
   .card p, .pain-list li, .faq details p { font-size: 1.125rem; }
   .shell { padding: 0 28px; }
   .hero { padding-top: 56px; }
